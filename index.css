@@ -17,3 +17,15 @@
 @import url(./blocks/to-do/__item-button/_type/to-do__item-button_type_edit.css);
 
 @import url(./blocks/footer/footer.css);
+
+.to-do__item-text {
+  flex: 1 1 0;
+  min-inline-size: 0;
+  white-space: normal;
+  overflow-wrap: break-word;
+  overflow-wrap: anywhere;
+}
+
+.to-do__item-button {
+  flex-shrink: 0;
+}
